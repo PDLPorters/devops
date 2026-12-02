@@ -12,7 +12,7 @@ runs:
     - name: Install OpenCV (via brew)
       shell: bash
       if: runner.os == 'macOS'
-      run: brew install opencv
+      run: brew install opencv@4
     - name: Install OpenCV (via Alien::OpenCV)
       shell: bash
       if: runner.os == 'Windows'
