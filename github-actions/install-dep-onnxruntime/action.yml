@@ -26,7 +26,7 @@ runs:
         VCPKG_PREFIX_UNIX="$(cygpath -u "$VCPKG_PREFIX")"
         mkdir -p "$VCPKG_PREFIX_UNIX/include/onnxruntime" "$VCPKG_PREFIX_UNIX/lib" "$VCPKG_PREFIX_UNIX/bin"
         curl -fsSL "https://github.com/microsoft/onnxruntime/releases/download/v${ORT_VER}/onnxruntime-win-x64-${ORT_VER}.zip" -o /tmp/ort.zip
-        unzip -q /tmp/ort.zip -d /tmp/ort
+        powershell.exe -NoProfile -Command "Expand-Archive -Force -Path '$(cygpath -w /tmp/ort.zip)' -DestinationPath '$(cygpath -w /tmp/ort)'"
         cp -r "/tmp/ort/onnxruntime-win-x64-${ORT_VER}/include/"* "$VCPKG_PREFIX_UNIX/include/onnxruntime/"
         cp -r "/tmp/ort/onnxruntime-win-x64-${ORT_VER}/lib/"*.lib "$VCPKG_PREFIX_UNIX/lib/"
         cp -r "/tmp/ort/onnxruntime-win-x64-${ORT_VER}/lib/"*.dll "$VCPKG_PREFIX_UNIX/bin/"
