@@ -222,6 +222,8 @@ groups:
       repo: 'https://github.com/PDLPorters/PDL-Opt-QP'
       depends-on:
         - PDL-LinearAlgebra
+      apt:
+        - gfortran
     - dist: Gimp
       repo: 'https://gitlab.gnome.org/GNOME/gimp-perl'
       graphical-display: true
