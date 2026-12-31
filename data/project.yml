@@ -175,11 +175,11 @@ groups:
         - PDL-FFTW3
         - PDL-LinearAlgebra
     - dist: 'PDL-IO-Matlab'
-      repo: 'https://github.com/jlapeyre/PDL-IO-Matlab'
+      repo: 'https://github.com/PDLPorters/PDL-IO-Matlab'
       apt:
         - libmatio-dev
     - dist: 'PDL-NDBin'
-      repo: 'https://github.com/ebaudrez/PDL-NDBin'
+      repo: 'https://github.com/PDLPorters/PDL-NDBin'
     - repo: 'https://github.com/moocow-the-bovine/PDL-CCS'
       dist: PDL-CCS
     - repo: 'https://github.com/moocow-the-bovine/PDL-Cluster'
@@ -219,12 +219,9 @@ groups:
     - repo: https://github.com/run4flat/PDL-Prima-DirectImage
       key: PDL-Prima-DirectImage
     - dist: PDL-Opt-QP
-      repo: 'https://github.com/mvgrimes/pdl-opt-qp'
-      apt:
-        - libblas-dev
-      skip: |
-        Linker does not load libblas. LD_PRELOAD is a solution.
-        Reported at <https://github.com/mvgrimes/pdl-opt-qp/issues/2>.
+      repo: 'https://github.com/PDLPorters/PDL-Opt-QP'
+      depends-on:
+        - PDL-LinearAlgebra
     - dist: Gimp
       repo: 'https://gitlab.gnome.org/GNOME/gimp-perl'
       graphical-display: true
@@ -259,9 +256,9 @@ groups:
     - dist: PDL-FuncND
       repo: https://gitlab.com/djerius/PDL-FuncND
     - dist: PDL-Fit-Levmar
-      repo: https://github.com/jlapeyre/PDL-Fit-Levmar
+      repo: https://github.com/PDLPorters/PDL-Fit-Levmar
     - dist: PDL-DSP-Fir
-      repo: https://github.com/jlapeyre/PDL-DSP-Fir
+      repo: https://github.com/PDLPorters/PDL-DSP-Fir
     - dist: Astro-FITS-CFITSIO-Simple
       apt:
         - libcfitsio-dev
